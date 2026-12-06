@@ -4,6 +4,10 @@
 # - value: x
 #   date: Day/Month/Year
 #
+- value: 13.35
+  date: 30/11/2026
+- value: 10.51
+  date: 31/10/2026
 - value: 10.19
   date: 27/09/2026
 - value: 10.37
